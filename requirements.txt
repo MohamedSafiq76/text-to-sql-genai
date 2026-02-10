@@ -1,0 +1,7 @@
+streamlit
+pandas
+sqlalchemy
+python-dotenv
+langchain-huggingface
+huggingface_hub
+openpyxl
